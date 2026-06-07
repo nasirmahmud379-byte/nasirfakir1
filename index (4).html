@@ -3,28 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Md. Nasir Fakir — Digital Marketing Expert | SEO Specialist | Website Designer | Nasir Smart Marketing</title>
-    <meta name="description" content="Md. Nasir Fakir is a Professional Digital Marketing Specialist from Bangladesh helping businesses grow with SEO, Website Design, Facebook Ads & Social Media Marketing. Hire now!">
-    <meta name="keywords" content="Digital Marketing Expert, SEO Specialist, Website Designer, Facebook Ads, Lead Generation, Social Media Marketing, Bangladesh, Nasir Smart Marketing">
-    <meta name="author" content="Md. Nasir Fakir">
+    <title>Nasir Fakir — Digital Marketing Expert | SEO Specialist | Website Designer | Nasir Smart Marketing</title>
+    <meta name="description" content="Nasir Fakir is a Professional Digital Marketing Specialist from Bangladesh helping businesses grow with SEO, Website Design, Facebook Ads & Social Media Marketing. Hire now!">
+    <meta name="keywords" content="Digital Marketing Expert, SEO Specialist, Website Designer, Facebook Ads, Lead Generation, Social Media Marketing, Bangladesh, Nasir Smart Marketing, Nasir Fakir">
+    <meta name="author" content="Nasir Fakir">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://nasirsmartmarketing.com/">
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Md. Nasir Fakir — Digital Marketing Expert & SEO Specialist">
+    <meta property="og:title" content="Nasir Fakir — Digital Marketing Expert & SEO Specialist">
     <meta property="og:description" content="Helping Businesses Grow with SEO, Website Design & High-Converting Facebook Ads">
     <meta property="og:image" content="https://i.postimg.cc/3WPSTQyP/profile.jpg">
     <meta property="og:url" content="https://nasirsmartmarketing.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Nasir Smart Marketing">
 
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Md. Nasir Fakir — Digital Marketing Expert & SEO Specialist">
+    <meta name="twitter:title" content="Nasir Fakir — Digital Marketing Expert & SEO Specialist">
     <meta name="twitter:description" content="Helping Businesses Grow with SEO, Website Design & High-Converting Facebook Ads">
     <meta name="twitter:image" content="https://i.postimg.cc/3WPSTQyP/profile.jpg">
 
-    <!-- Schema Markup -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -43,7 +40,7 @@
         },
         "founder": {
             "@type": "Person",
-            "name": "Md. Nasir Fakir",
+            "name": "Nasir Fakir",
             "jobTitle": "Digital Marketing Specialist",
             "telephone": "+8801871768725",
             "email": "nasirmahmud984@gmail.com"
@@ -52,15 +49,12 @@
     }
     </script>
 
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- AOS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
-    <!-- Tailwind -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -83,15 +77,14 @@
         }
     </script>
 
-    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: 'Inter', sans-serif;
-            background: #050510;
-            color: #e2e8f0;
+            background: #f0f2f7;
+            color: #334155;
             overflow-x: hidden;
         }
         h1, h2, h3, h4, h5, h6 { font-family: 'Sora', sans-serif; }
@@ -99,24 +92,35 @@
         ::selection { background: #7c3aed; color: #fff; }
 
         ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #0a0a1a; }
+        ::-webkit-scrollbar-track { background: #e8eaf0; }
         ::-webkit-scrollbar-thumb { background: #7c3aed; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #6d28d9; }
 
+        /* Light Glass Card */
         .glass {
-            background: rgba(255,255,255,0.04);
+            background: rgba(255,255,255,0.65);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.8);
+            box-shadow: 0 4px 24px rgba(124,58,237,0.04);
         }
         .glass-hover {
             transition: all 0.4s ease;
         }
         .glass-hover:hover {
-            background: rgba(255,255,255,0.08);
-            border-color: rgba(124,58,237,0.4);
+            background: rgba(255,255,255,0.9);
+            border-color: rgba(124,58,237,0.3);
             transform: translateY(-4px);
-            box-shadow: 0 20px 60px rgba(124,58,237,0.15);
+            box-shadow: 0 20px 60px rgba(124,58,237,0.1);
+        }
+
+        /* Solid white card for more contrast */
+        .glass-solid {
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.9);
+            box-shadow: 0 4px 30px rgba(124,58,237,0.06);
         }
 
         .gradient-text {
@@ -127,17 +131,25 @@
         }
 
         .hero-bg {
-            background: radial-gradient(ellipse at 20% 50%, rgba(124,58,237,0.15) 0%, transparent 50%),
-                        radial-gradient(ellipse at 80% 50%, rgba(59,130,246,0.1) 0%, transparent 50%),
-                        radial-gradient(ellipse at 50% 100%, rgba(99,102,241,0.1) 0%, transparent 50%),
-                        #050510;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(124,58,237,0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 50%, rgba(59,130,246,0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 100%, rgba(99,102,241,0.06) 0%, transparent 50%),
+                linear-gradient(180deg, #eef0f7 0%, #f0f2f7 100%);
+        }
+
+        .section-light {
+            background: #f5f6fa;
+        }
+        .section-white {
+            background: #ffffff;
         }
 
         .orb {
             position: absolute;
             border-radius: 50%;
-            filter: blur(80px);
-            opacity: 0.3;
+            filter: blur(100px);
+            opacity: 0.15;
             animation: float 8s ease-in-out infinite;
         }
         .orb-1 {
@@ -183,7 +195,7 @@
         }
 
         .skill-bar-bg {
-            background: rgba(255,255,255,0.06);
+            background: rgba(124,58,237,0.08);
             border-radius: 999px;
             overflow: hidden;
         }
@@ -199,7 +211,7 @@
             position: absolute;
             left: 20px; top: 0; bottom: 0;
             width: 2px;
-            background: linear-gradient(to bottom, #7c3aed, #3b82f6, transparent);
+            background: linear-gradient(to bottom, #7c3aed, #3b82f6, #c7d2fe);
         }
         .timeline-dot {
             position: absolute;
@@ -207,15 +219,15 @@
             width: 18px; height: 18px;
             border-radius: 50%;
             background: linear-gradient(135deg, #7c3aed, #3b82f6);
-            border: 3px solid #050510;
+            border: 3px solid #ffffff;
             z-index: 2;
+            box-shadow: 0 0 0 4px rgba(124,58,237,0.15);
         }
 
         @keyframes pulse-glow {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(124,58,237,0.4); }
+            0%, 100% { box-shadow: 0 0 0 0 rgba(124,58,237,0.3); }
             50% { box-shadow: 0 0 0 12px rgba(124,58,237,0); }
         }
-        .pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
 
         .btn-shine { position: relative; overflow: hidden; }
         .btn-shine::after {
@@ -223,7 +235,7 @@
             position: absolute;
             top: -50%; left: -50%;
             width: 200%; height: 200%;
-            background: linear-gradient(to right, transparent 0%, rgba(255,255,255,0.15) 50%, transparent 100%);
+            background: linear-gradient(to right, transparent 0%, rgba(255,255,255,0.25) 50%, transparent 100%);
             transform: rotate(30deg) translateX(-100%);
             transition: transform 0.6s ease;
         }
@@ -231,21 +243,21 @@
 
         .particle {
             position: absolute;
-            width: 3px; height: 3px;
-            background: rgba(124,58,237,0.5);
+            width: 4px; height: 4px;
+            background: rgba(124,58,237,0.3);
             border-radius: 50%;
             animation: particle-float 6s ease-in-out infinite;
         }
         @keyframes particle-float {
             0%, 100% { transform: translateY(0) translateX(0); opacity: 0; }
-            10% { opacity: 1; }
-            90% { opacity: 1; }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
             100% { transform: translateY(-100vh) translateX(50px); opacity: 0; }
         }
 
         .section-divider {
             height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(124,58,237,0.3), rgba(59,130,246,0.3), transparent);
+            background: linear-gradient(90deg, transparent, rgba(124,58,237,0.15), rgba(59,130,246,0.15), transparent);
         }
 
         .testimonial-track {
@@ -269,7 +281,7 @@
         .lightbox {
             display: none;
             position: fixed; inset: 0; z-index: 100;
-            background: rgba(0,0,0,0.9);
+            background: rgba(0,0,0,0.85);
             backdrop-filter: blur(10px);
             align-items: center; justify-content: center;
         }
@@ -296,30 +308,39 @@
             background: #25d366;
             border-radius: 50%;
             display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            animation: pulse-glow-wa 2s ease-in-out infinite;
+            box-shadow: 0 4px 20px rgba(37,211,102,0.35);
             transition: transform 0.3s ease;
         }
         .whatsapp-float:hover { transform: scale(1.1); }
-        @keyframes pulse-glow-wa {
-            0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
-            50% { box-shadow: 0 4px 30px rgba(37,211,102,0.6); }
+
+        .call-float {
+            position: fixed;
+            bottom: 90px; right: 24px; z-index: 50;
+            width: 56px; height: 56px;
+            background: linear-gradient(135deg, #7c3aed, #3b82f6);
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 4px 20px rgba(124,58,237,0.3);
+            transition: transform 0.3s ease;
         }
+        .call-float:hover { transform: scale(1.1); }
 
         .filter-btn.active {
             background: linear-gradient(135deg, #7c3aed, #3b82f6);
             color: white;
+            border-color: transparent;
         }
 
         .toast {
             position: fixed;
             bottom: 100px; right: 24px; z-index: 60;
             padding: 16px 24px; border-radius: 12px;
-            background: rgba(124,58,237,0.9);
+            background: #7c3aed;
             backdrop-filter: blur(10px);
             color: white; font-weight: 500;
             transform: translateX(200%);
             transition: transform 0.4s ease;
+            box-shadow: 0 8px 30px rgba(124,58,237,0.3);
         }
         .toast.show { transform: translateX(0); }
 
@@ -336,18 +357,20 @@
             50% { opacity: 0; }
         }
 
-        /* Call float button */
-        .call-float {
-            position: fixed;
-            bottom: 90px; right: 24px; z-index: 50;
-            width: 56px; height: 56px;
-            background: linear-gradient(135deg, #7c3aed, #3b82f6);
-            border-radius: 50%;
-            display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 4px 20px rgba(124,58,237,0.4);
-            transition: transform 0.3s ease;
+        /* Navbar scrolled state - light */
+        .navbar-scrolled {
+            background: rgba(255,255,255,0.85) !important;
+            backdrop-filter: blur(20px) !important;
+            -webkit-backdrop-filter: blur(20px) !important;
+            border-bottom: 1px solid rgba(124,58,237,0.08) !important;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.06) !important;
         }
-        .call-float:hover { transform: scale(1.1); }
+
+        /* Decorative dot grid for sections */
+        .dot-grid {
+            background-image: radial-gradient(rgba(124,58,237,0.07) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
     </style>
 </head>
 <body class="antialiased">
@@ -358,21 +381,21 @@
             <div class="flex items-center justify-between h-20">
                 <a href="#hero" class="flex items-center gap-3">
                     <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-purple to-brand-blue flex items-center justify-center font-heading font-bold text-white text-lg">N</div>
-                    <span class="font-heading font-bold text-lg text-white">Nasir <span class="gradient-text">Smart</span></span>
+                    <span class="font-heading font-bold text-lg text-slate-800">Nasir <span class="gradient-text">Smart</span></span>
                 </a>
                 <div class="hidden lg:flex items-center gap-8">
-                    <a href="#hero" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors">Home</a>
-                    <a href="#about" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors">About</a>
-                    <a href="#services" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors">Services</a>
-                    <a href="#portfolio" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors">Portfolio</a>
-                    <a href="#testimonials" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors">Testimonials</a>
-                    <a href="#contact" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors">Contact</a>
-                    <a href="tel:+8801871768725" class="hidden lg:flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
+                    <a href="#hero" class="nav-link text-sm font-medium text-slate-500 hover:text-brand-purple transition-colors">Home</a>
+                    <a href="#about" class="nav-link text-sm font-medium text-slate-500 hover:text-brand-purple transition-colors">About</a>
+                    <a href="#services" class="nav-link text-sm font-medium text-slate-500 hover:text-brand-purple transition-colors">Services</a>
+                    <a href="#portfolio" class="nav-link text-sm font-medium text-slate-500 hover:text-brand-purple transition-colors">Portfolio</a>
+                    <a href="#testimonials" class="nav-link text-sm font-medium text-slate-500 hover:text-brand-purple transition-colors">Testimonials</a>
+                    <a href="#contact" class="nav-link text-sm font-medium text-slate-500 hover:text-brand-purple transition-colors">Contact</a>
+                    <a href="tel:+8801871768725" class="hidden lg:flex items-center gap-2 text-sm text-slate-400 hover:text-brand-purple transition-colors">
                         <i data-lucide="phone" class="w-4 h-4"></i> +880 1871-768725
                     </a>
                     <a href="#contact" class="btn-shine ml-4 px-6 py-2.5 rounded-full bg-gradient-to-r from-brand-purple to-brand-blue text-white text-sm font-semibold hover:shadow-lg hover:shadow-brand-purple/25 transition-all">Hire Me</a>
                 </div>
-                <button id="menuBtn" class="lg:hidden text-white p-2" aria-label="Open menu">
+                <button id="menuBtn" class="lg:hidden text-slate-700 p-2" aria-label="Open menu">
                     <i data-lucide="menu" class="w-6 h-6"></i>
                 </button>
             </div>
@@ -380,33 +403,33 @@
     </nav>
 
     <!-- Mobile Menu -->
-    <div id="mobileMenu" class="mobile-menu fixed inset-y-0 right-0 z-50 w-72 glass border-l border-white/10">
+    <div id="mobileMenu" class="mobile-menu fixed inset-y-0 right-0 z-50 w-72 bg-white border-l border-purple-100 shadow-2xl">
         <div class="p-6">
-            <button id="closeMenu" class="text-white mb-8" aria-label="Close menu">
+            <button id="closeMenu" class="text-slate-700 mb-8" aria-label="Close menu">
                 <i data-lucide="x" class="w-6 h-6"></i>
             </button>
             <div class="flex flex-col gap-6">
-                <a href="#hero" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">Home</a>
-                <a href="#about" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">About</a>
-                <a href="#services" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">Services</a>
-                <a href="#experience" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">Experience</a>
-                <a href="#skills" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">Skills</a>
-                <a href="#portfolio" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">Portfolio</a>
-                <a href="#testimonials" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">Testimonials</a>
-                <a href="#faq" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">FAQ</a>
-                <a href="#contact" class="mobile-link text-lg font-medium text-gray-300 hover:text-white transition-colors">Contact</a>
+                <a href="#hero" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">Home</a>
+                <a href="#about" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">About</a>
+                <a href="#services" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">Services</a>
+                <a href="#experience" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">Experience</a>
+                <a href="#skills" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">Skills</a>
+                <a href="#portfolio" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">Portfolio</a>
+                <a href="#testimonials" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">Testimonials</a>
+                <a href="#faq" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">FAQ</a>
+                <a href="#contact" class="mobile-link text-lg font-medium text-slate-600 hover:text-brand-purple transition-colors">Contact</a>
                 <div class="section-divider my-2"></div>
-                <a href="tel:+8801871768725" class="flex items-center gap-2 text-gray-300 hover:text-white transition-colors">
+                <a href="tel:+8801871768725" class="flex items-center gap-2 text-slate-500 hover:text-brand-purple transition-colors">
                     <i data-lucide="phone" class="w-4 h-4 text-brand-purple"></i> +880 1871-768725
                 </a>
-                <a href="mailto:nasirmahmud984@gmail.com" class="flex items-center gap-2 text-gray-300 hover:text-white transition-colors">
+                <a href="mailto:nasirmahmud984@gmail.com" class="flex items-center gap-2 text-slate-500 hover:text-brand-purple transition-colors">
                     <i data-lucide="mail" class="w-4 h-4 text-brand-purple"></i> nasirmahmud984@gmail.com
                 </a>
                 <a href="#contact" class="btn-shine mt-4 px-6 py-3 rounded-full bg-gradient-to-r from-brand-purple to-brand-blue text-white text-center font-semibold">Hire Me</a>
             </div>
         </div>
     </div>
-    <div id="menuOverlay" class="fixed inset-0 bg-black/50 z-40 hidden"></div>
+    <div id="menuOverlay" class="fixed inset-0 bg-black/30 z-40 hidden"></div>
 
     <!-- ============ HERO SECTION ============ -->
     <section id="hero" class="hero-bg relative min-h-screen flex items-center pt-20 overflow-hidden">
@@ -419,68 +442,66 @@
         <div class="particle" style="left:60%; animation-delay:0.5s; animation-duration:9s;"></div>
         <div class="particle" style="left:80%; animation-delay:3s; animation-duration:6s;"></div>
         <div class="particle" style="left:90%; animation-delay:1.5s; animation-duration:8s;"></div>
-        <div class="particle" style="left:50%; animation-delay:4s; animation-duration:7s;"></div>
-        <div class="particle" style="left:30%; animation-delay:2.5s; animation-duration:10s;"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div data-aos="fade-right" data-aos-duration="1000">
                     <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
-                        <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
-                        <span class="text-sm text-gray-300">Available for Projects</span>
+                        <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                        <span class="text-sm text-slate-600">Available for Projects</span>
                     </div>
-                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6">
                         Digital Marketing Expert,<br>
                         <span class="gradient-text" id="typedText"></span><span class="typed-cursor">|</span>
                     </h1>
-                    <p class="text-lg text-gray-400 leading-relaxed mb-8 max-w-lg">
+                    <p class="text-lg text-slate-500 leading-relaxed mb-8 max-w-lg">
                         I help businesses increase traffic, generate quality leads, improve search rankings, and grow revenue through strategic digital marketing solutions.
                     </p>
                     <div class="flex flex-wrap gap-4 mb-8">
-                        <a href="#contact" class="btn-shine px-8 py-3.5 rounded-full bg-gradient-to-r from-brand-purple to-brand-blue text-white font-semibold hover:shadow-xl hover:shadow-brand-purple/30 transition-all flex items-center gap-2">
+                        <a href="#contact" class="btn-shine px-8 py-3.5 rounded-full bg-gradient-to-r from-brand-purple to-brand-blue text-white font-semibold hover:shadow-xl hover:shadow-brand-purple/25 transition-all flex items-center gap-2">
                             <i data-lucide="send" class="w-4 h-4"></i> Hire Me
                         </a>
-                        <a href="#services" class="px-8 py-3.5 rounded-full glass glass-hover text-white font-semibold flex items-center gap-2">
+                        <a href="#services" class="px-8 py-3.5 rounded-full glass glass-hover text-slate-700 font-semibold flex items-center gap-2">
                             <i data-lucide="layers" class="w-4 h-4"></i> View Services
                         </a>
-                        <a href="https://wa.me/8801871768725" target="_blank" class="px-8 py-3.5 rounded-full bg-[#25d366] text-white font-semibold hover:shadow-xl hover:shadow-green-500/30 transition-all flex items-center gap-2">
+                        <a href="https://wa.me/8801871768725" target="_blank" class="px-8 py-3.5 rounded-full bg-[#25d366] text-white font-semibold hover:shadow-xl hover:shadow-green-500/25 transition-all flex items-center gap-2">
                             <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp Now
                         </a>
-                        <a href="#portfolio" class="px-8 py-3.5 rounded-full glass glass-hover text-white font-semibold flex items-center gap-2">
+                        <a href="#portfolio" class="px-8 py-3.5 rounded-full glass glass-hover text-slate-700 font-semibold flex items-center gap-2">
                             <i data-lucide="briefcase" class="w-4 h-4"></i> Portfolio
                         </a>
                     </div>
                     <div class="flex gap-8">
                         <div>
-                            <div class="text-2xl font-bold text-white counter-number" data-target="150">0</div>
-                            <div class="text-sm text-gray-500">Projects Done</div>
+                            <div class="text-2xl font-bold text-slate-800 counter-number" data-target="150">0</div>
+                            <div class="text-sm text-slate-400">Projects Done</div>
                         </div>
                         <div>
-                            <div class="text-2xl font-bold text-white counter-number" data-target="120">0</div>
-                            <div class="text-sm text-gray-500">Happy Clients</div>
+                            <div class="text-2xl font-bold text-slate-800 counter-number" data-target="120">0</div>
+                            <div class="text-sm text-slate-400">Happy Clients</div>
                         </div>
                         <div>
-                            <div class="text-2xl font-bold text-white counter-number" data-target="5">0</div>
-                            <div class="text-sm text-gray-500">Years Experience</div>
+                            <div class="text-2xl font-bold text-slate-800 counter-number" data-target="5">0</div>
+                            <div class="text-sm text-slate-400">Years Experience</div>
                         </div>
                     </div>
                 </div>
                 <div class="flex justify-center" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
                     <div class="relative">
-                        <div class="absolute inset-0 -m-8 border border-brand-purple/20 rounded-full animate-spin" style="animation-duration:20s;"></div>
+                        <div class="absolute inset-0 -m-8 border border-brand-purple/15 rounded-full animate-spin" style="animation-duration:20s;"></div>
                         <div class="absolute inset-0 -m-16 border border-brand-blue/10 rounded-full animate-spin" style="animation-duration:30s; animation-direction:reverse;"></div>
-                        <div class="absolute -top-4 -right-4 w-8 h-8 bg-brand-purple rounded-lg animate-bounce" style="animation-duration:3s;"></div>
-                        <div class="absolute -bottom-4 -left-4 w-6 h-6 bg-brand-blue rounded-full animate-bounce" style="animation-duration:2s; animation-delay:1s;"></div>
+                        <div class="absolute -top-4 -right-4 w-8 h-8 bg-brand-purple rounded-lg animate-bounce shadow-lg shadow-brand-purple/30" style="animation-duration:3s;"></div>
+                        <div class="absolute -bottom-4 -left-4 w-6 h-6 bg-brand-blue rounded-full animate-bounce shadow-lg shadow-brand-blue/30" style="animation-duration:2s; animation-delay:1s;"></div>
                         <div class="absolute top-1/2 -right-10 w-4 h-4 bg-brand-indigo rounded-full animate-pulse"></div>
-                        <div class="profile-glow w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden">
-                            <img src="https://i.postimg.cc/3WPSTQyP/profile.jpg" alt="Md. Nasir Fakir - Digital Marketing Expert" class="w-full h-full object-cover" loading="eager">
+                        <div class="profile-glow w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden shadow-2xl shadow-brand-purple/20">
+                            <img src="https://i.postimg.cc/3WPSTQyP/profile.jpg" alt="Nasir Fakir - Digital Marketing Expert" class="w-full h-full object-cover" loading="eager">
                         </div>
                     </div>
                 </div>
             </div>
         </div>
         <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-            <a href="#about" class="text-gray-500 hover:text-brand-purple transition-colors">
+            <a href="#about" class="text-slate-400 hover:text-brand-purple transition-colors">
                 <i data-lucide="chevron-down" class="w-6 h-6"></i>
             </a>
         </div>
@@ -489,22 +510,22 @@
     <div class="section-divider"></div>
 
     <!-- ============ ABOUT SECTION ============ -->
-    <section id="about" class="py-20 lg:py-32 relative overflow-hidden">
-        <div class="orb" style="width:300px;height:300px;background:#7c3aed;top:10%;right:-100px;opacity:0.1;"></div>
+    <section id="about" class="py-20 lg:py-32 section-white relative overflow-hidden">
+        <div class="orb" style="width:300px;height:300px;background:#7c3aed;top:10%;right:-100px;opacity:0.08;"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-2 gap-16 items-center">
                 <div data-aos="fade-right" data-aos-duration="800">
                     <div class="relative">
-                        <div class="glass rounded-3xl overflow-hidden p-2">
-                            <img src="https://i.postimg.cc/3WPSTQyP/profile.jpg" alt="Md. Nasir Fakir" class="w-full h-[500px] object-cover rounded-2xl">
+                        <div class="glass-solid rounded-3xl overflow-hidden p-2 shadow-xl shadow-brand-purple/10">
+                            <img src="https://i.postimg.cc/3WPSTQyP/profile.jpg" alt="Nasir Fakir" class="w-full h-[500px] object-cover rounded-2xl">
                         </div>
-                        <div class="absolute -bottom-6 -right-6 glass rounded-2xl p-4 flex items-center gap-3">
+                        <div class="absolute -bottom-6 -right-6 glass-solid rounded-2xl p-4 flex items-center gap-3 shadow-lg shadow-brand-purple/10">
                             <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-purple to-brand-blue flex items-center justify-center">
                                 <i data-lucide="award" class="w-6 h-6 text-white"></i>
                             </div>
                             <div>
-                                <div class="text-white font-semibold">5+ Years</div>
-                                <div class="text-gray-400 text-sm">Experience</div>
+                                <div class="text-slate-800 font-semibold">5+ Years</div>
+                                <div class="text-slate-400 text-sm">Experience</div>
                             </div>
                         </div>
                     </div>
@@ -512,50 +533,50 @@
                 <div data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
                     <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                         <i data-lucide="user" class="w-4 h-4 text-brand-purple"></i>
-                        <span class="text-sm text-gray-300 uppercase tracking-widest">About Me</span>
+                        <span class="text-sm text-slate-500 uppercase tracking-widest">About Me</span>
                     </div>
-                    <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
-                        Md. Nasir <span class="gradient-text">Fakir</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                        Nasir <span class="gradient-text">Fakir</span>
                     </h2>
                     <p class="text-xl text-brand-purple font-semibold mb-4">Digital Marketing Specialist</p>
-                    <p class="text-gray-400 leading-relaxed mb-6">
+                    <p class="text-slate-500 leading-relaxed mb-6">
                         I am a professional Digital Marketing Specialist helping businesses grow online through SEO, Website Design, Facebook Advertising, Lead Generation, and Social Media Marketing. My goal is to help brands increase visibility, generate leads, and achieve sustainable business growth.
                     </p>
-                    <div class="flex items-center gap-2 text-gray-400 mb-4">
+                    <div class="flex items-center gap-2 text-slate-500 mb-4">
                         <i data-lucide="map-pin" class="w-4 h-4 text-brand-purple"></i>
                         <span>Rajbari, Bangladesh</span>
                     </div>
-                    <div class="flex items-center gap-2 text-gray-400 mb-4">
+                    <div class="flex items-center gap-2 text-slate-500 mb-4">
                         <i data-lucide="mail" class="w-4 h-4 text-brand-purple"></i>
                         <a href="mailto:nasirmahmud984@gmail.com" class="hover:text-brand-purple transition-colors">nasirmahmud984@gmail.com</a>
                     </div>
-                    <div class="flex items-center gap-2 text-gray-400 mb-8">
+                    <div class="flex items-center gap-2 text-slate-500 mb-8">
                         <i data-lucide="phone" class="w-4 h-4 text-brand-purple"></i>
                         <a href="tel:+8801871768725" class="hover:text-brand-purple transition-colors">+880 1871-768725</a>
                     </div>
                     <div class="grid grid-cols-2 gap-4 mb-8">
-                        <div class="glass rounded-xl p-4">
+                        <div class="glass-solid rounded-xl p-4">
                             <div class="text-2xl font-bold gradient-text">150+</div>
-                            <div class="text-gray-400 text-sm">Projects Completed</div>
+                            <div class="text-slate-500 text-sm">Projects Completed</div>
                         </div>
-                        <div class="glass rounded-xl p-4">
+                        <div class="glass-solid rounded-xl p-4">
                             <div class="text-2xl font-bold gradient-text">120+</div>
-                            <div class="text-gray-400 text-sm">Happy Clients</div>
+                            <div class="text-slate-500 text-sm">Happy Clients</div>
                         </div>
-                        <div class="glass rounded-xl p-4">
+                        <div class="glass-solid rounded-xl p-4">
                             <div class="text-2xl font-bold gradient-text">5K+</div>
-                            <div class="text-gray-400 text-sm">Leads Generated</div>
+                            <div class="text-slate-500 text-sm">Leads Generated</div>
                         </div>
-                        <div class="glass rounded-xl p-4">
+                        <div class="glass-solid rounded-xl p-4">
                             <div class="text-2xl font-bold gradient-text">25+</div>
-                            <div class="text-gray-400 text-sm">Services Offered</div>
+                            <div class="text-slate-500 text-sm">Services Offered</div>
                         </div>
                     </div>
                     <div class="flex flex-wrap gap-4">
-                        <a href="#contact" class="btn-shine px-8 py-3.5 rounded-full bg-gradient-to-r from-brand-purple to-brand-blue text-white font-semibold hover:shadow-xl hover:shadow-brand-purple/30 transition-all flex items-center gap-2">
+                        <a href="#contact" class="btn-shine px-8 py-3.5 rounded-full bg-gradient-to-r from-brand-purple to-brand-blue text-white font-semibold hover:shadow-xl hover:shadow-brand-purple/25 transition-all flex items-center gap-2">
                             <i data-lucide="download" class="w-4 h-4"></i> Download CV
                         </a>
-                        <a href="#contact" class="px-8 py-3.5 rounded-full glass glass-hover text-white font-semibold flex items-center gap-2">
+                        <a href="#contact" class="px-8 py-3.5 rounded-full glass glass-hover text-slate-700 font-semibold flex items-center gap-2">
                             <i data-lucide="mail" class="w-4 h-4"></i> Contact Me
                         </a>
                     </div>
@@ -567,18 +588,18 @@
     <div class="section-divider"></div>
 
     <!-- ============ SERVICES SECTION ============ -->
-    <section id="services" class="py-20 lg:py-32 relative overflow-hidden">
-        <div class="orb" style="width:350px;height:350px;background:#3b82f6;bottom:10%;left:-100px;opacity:0.1;"></div>
+    <section id="services" class="py-20 lg:py-32 section-light dot-grid relative overflow-hidden">
+        <div class="orb" style="width:350px;height:350px;background:#3b82f6;bottom:10%;left:-100px;opacity:0.06;"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="sparkles" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">My Services</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">My Services</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     Premium <span class="gradient-text">Digital Marketing</span> Services
                 </h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">Comprehensive digital marketing solutions to grow your business, increase visibility, and drive revenue.</p>
+                <p class="text-slate-500 max-w-2xl mx-auto">Comprehensive digital marketing solutions to grow your business, increase visibility, and drive revenue.</p>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="servicesGrid"></div>
         </div>
@@ -587,14 +608,14 @@
     <div class="section-divider"></div>
 
     <!-- ============ EXPERIENCE SECTION ============ -->
-    <section id="experience" class="py-20 lg:py-32 relative overflow-hidden">
+    <section id="experience" class="py-20 lg:py-32 section-white relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="briefcase" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">Experience</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">Experience</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     Professional <span class="gradient-text">Expertise</span>
                 </h2>
             </div>
@@ -611,22 +632,22 @@
     <div class="section-divider"></div>
 
     <!-- ============ SKILLS SECTION ============ -->
-    <section id="skills" class="py-20 lg:py-32 relative overflow-hidden">
-        <div class="orb" style="width:250px;height:250px;background:#6366f1;top:20%;right:-50px;opacity:0.1;"></div>
+    <section id="skills" class="py-20 lg:py-32 section-light relative overflow-hidden">
+        <div class="orb" style="width:250px;height:250px;background:#6366f1;top:20%;right:-50px;opacity:0.06;"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="bar-chart-3" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">Skills</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">Skills</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     My <span class="gradient-text">Expertise</span> Level
                 </h2>
             </div>
             <div class="grid lg:grid-cols-2 gap-12">
                 <div class="space-y-6" data-aos="fade-right" id="skillBars"></div>
-                <div class="glass rounded-3xl p-8" data-aos="fade-left">
-                    <h3 class="font-heading text-xl font-semibold text-white mb-6">Core Competencies</h3>
+                <div class="glass-solid rounded-3xl p-8 shadow-lg shadow-brand-purple/5" data-aos="fade-left">
+                    <h3 class="font-heading text-xl font-semibold text-slate-800 mb-6">Core Competencies</h3>
                     <div class="grid grid-cols-2 gap-4" id="skillCircles"></div>
                 </div>
             </div>
@@ -636,23 +657,22 @@
     <div class="section-divider"></div>
 
     <!-- ============ CERTIFICATIONS SECTION ============ -->
-    <section id="certifications" class="py-20 lg:py-32 relative overflow-hidden">
+    <section id="certifications" class="py-20 lg:py-32 section-white relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="award" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">Certifications</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">Certifications</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     Professional <span class="gradient-text">Certifications</span>
                 </h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">Verified credentials from top organizations proving my expertise and commitment to excellence.</p>
+                <p class="text-slate-500 max-w-2xl mx-auto">Verified credentials from top organizations proving my expertise and commitment to excellence.</p>
             </div>
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="certGrid"></div>
         </div>
     </section>
 
-    <!-- Lightbox -->
     <div id="lightbox" class="lightbox">
         <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white p-2 hover:text-brand-purple transition-colors" aria-label="Close lightbox">
             <i data-lucide="x" class="w-8 h-8"></i>
@@ -663,25 +683,25 @@
     <div class="section-divider"></div>
 
     <!-- ============ PORTFOLIO SECTION ============ -->
-    <section id="portfolio" class="py-20 lg:py-32 relative overflow-hidden">
-        <div class="orb" style="width:300px;height:300px;background:#7c3aed;bottom:0;right:-100px;opacity:0.1;"></div>
+    <section id="portfolio" class="py-20 lg:py-32 section-light dot-grid relative overflow-hidden">
+        <div class="orb" style="width:300px;height:300px;background:#7c3aed;bottom:0;right:-100px;opacity:0.06;"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="briefcase" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">Portfolio</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">Portfolio</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     Featured <span class="gradient-text">Projects</span>
                 </h2>
             </div>
             <div class="flex flex-wrap justify-center gap-3 mb-12" data-aos="fade-up" data-aos-delay="100">
-                <button class="filter-btn active px-5 py-2 rounded-full glass text-sm font-medium text-gray-300 hover:text-white transition-all" data-filter="all">All Projects</button>
-                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-gray-300 hover:text-white transition-all" data-filter="seo">SEO Projects</button>
-                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-gray-300 hover:text-white transition-all" data-filter="web">Website Design</button>
-                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-gray-300 hover:text-white transition-all" data-filter="ads">Facebook Ads</button>
-                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-gray-300 hover:text-white transition-all" data-filter="lead">Lead Generation</button>
-                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-gray-300 hover:text-white transition-all" data-filter="smm">Social Media</button>
+                <button class="filter-btn active px-5 py-2 rounded-full glass text-sm font-medium text-slate-600 hover:text-brand-purple transition-all" data-filter="all">All Projects</button>
+                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-slate-600 hover:text-brand-purple transition-all" data-filter="seo">SEO Projects</button>
+                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-slate-600 hover:text-brand-purple transition-all" data-filter="web">Website Design</button>
+                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-slate-600 hover:text-brand-purple transition-all" data-filter="ads">Facebook Ads</button>
+                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-slate-600 hover:text-brand-purple transition-all" data-filter="lead">Lead Generation</button>
+                <button class="filter-btn px-5 py-2 rounded-full glass text-sm font-medium text-slate-600 hover:text-brand-purple transition-all" data-filter="smm">Social Media</button>
             </div>
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolioGrid"></div>
         </div>
@@ -690,14 +710,14 @@
     <div class="section-divider"></div>
 
     <!-- ============ ACHIEVEMENTS SECTION ============ -->
-    <section id="achievements" class="py-20 lg:py-32 relative overflow-hidden">
+    <section id="achievements" class="py-20 lg:py-32 section-white relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="trophy" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">Achievements</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">Achievements</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     Numbers That <span class="gradient-text">Speak</span>
                 </h2>
             </div>
@@ -708,15 +728,15 @@
     <div class="section-divider"></div>
 
     <!-- ============ WHY CHOOSE ME SECTION ============ -->
-    <section id="whychoose" class="py-20 lg:py-32 relative overflow-hidden">
-        <div class="orb" style="width:300px;height:300px;background:#3b82f6;top:10%;left:-100px;opacity:0.1;"></div>
+    <section id="whychoose" class="py-20 lg:py-32 section-light relative overflow-hidden">
+        <div class="orb" style="width:300px;height:300px;background:#3b82f6;top:10%;left:-100px;opacity:0.06;"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="shield-check" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">Why Choose Me</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">Why Choose Me</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     Why Clients <span class="gradient-text">Trust</span> Me
                 </h2>
             </div>
@@ -727,24 +747,24 @@
     <div class="section-divider"></div>
 
     <!-- ============ TESTIMONIALS SECTION ============ -->
-    <section id="testimonials" class="py-20 lg:py-32 relative overflow-hidden">
+    <section id="testimonials" class="py-20 lg:py-32 section-white relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="star" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">Testimonials</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">Testimonials</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     What Clients <span class="gradient-text">Say</span>
                 </h2>
             </div>
             <div class="relative overflow-hidden" data-aos="fade-up">
                 <div class="testimonial-track" id="testimonialTrack"></div>
                 <div class="flex justify-center gap-4 mt-8">
-                    <button onclick="moveTestimonial(-1)" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:bg-brand-purple/20 transition-colors" aria-label="Previous testimonial">
+                    <button onclick="moveTestimonial(-1)" class="w-12 h-12 rounded-full glass flex items-center justify-center text-slate-600 hover:bg-brand-purple hover:text-white transition-all" aria-label="Previous">
                         <i data-lucide="chevron-left" class="w-5 h-5"></i>
                     </button>
-                    <button onclick="moveTestimonial(1)" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:bg-brand-purple/20 transition-colors" aria-label="Next testimonial">
+                    <button onclick="moveTestimonial(1)" class="w-12 h-12 rounded-full glass flex items-center justify-center text-slate-600 hover:bg-brand-purple hover:text-white transition-all" aria-label="Next">
                         <i data-lucide="chevron-right" class="w-5 h-5"></i>
                     </button>
                 </div>
@@ -755,14 +775,14 @@
     <div class="section-divider"></div>
 
     <!-- ============ FAQ SECTION ============ -->
-    <section id="faq" class="py-20 lg:py-32 relative overflow-hidden">
+    <section id="faq" class="py-20 lg:py-32 section-light relative overflow-hidden">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="help-circle" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">FAQ</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">FAQ</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     Frequently Asked <span class="gradient-text">Questions</span>
                 </h2>
             </div>
@@ -773,19 +793,19 @@
     <div class="section-divider"></div>
 
     <!-- ============ CONTACT SECTION ============ -->
-    <section id="contact" class="py-20 lg:py-32 relative overflow-hidden">
-        <div class="orb" style="width:350px;height:350px;background:#7c3aed;top:20%;right:-100px;opacity:0.1;"></div>
-        <div class="orb" style="width:250px;height:250px;background:#3b82f6;bottom:10%;left:-50px;opacity:0.1;"></div>
+    <section id="contact" class="py-20 lg:py-32 section-white relative overflow-hidden">
+        <div class="orb" style="width:350px;height:350px;background:#7c3aed;top:20%;right:-100px;opacity:0.06;"></div>
+        <div class="orb" style="width:250px;height:250px;background:#3b82f6;bottom:10%;left:-50px;opacity:0.06;"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
                 <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6">
                     <i data-lucide="mail" class="w-4 h-4 text-brand-purple"></i>
-                    <span class="text-sm text-gray-300 uppercase tracking-widest">Get In Touch</span>
+                    <span class="text-sm text-slate-500 uppercase tracking-widest">Get In Touch</span>
                 </div>
-                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                     Let's Work <span class="gradient-text">Together</span>
                 </h2>
-                <p class="text-gray-400 max-w-2xl mx-auto">Ready to grow your business? Get in touch and let's discuss how I can help you achieve your goals.</p>
+                <p class="text-slate-500 max-w-2xl mx-auto">Ready to grow your business? Get in touch and let's discuss how I can help you achieve your goals.</p>
             </div>
             <div class="grid lg:grid-cols-5 gap-8">
                 <div class="lg:col-span-2 space-y-6" data-aos="fade-right">
@@ -794,8 +814,8 @@
                             <i data-lucide="message-circle" class="w-6 h-6 text-[#25d366]"></i>
                         </div>
                         <div>
-                            <div class="text-white font-semibold">WhatsApp</div>
-                            <div class="text-gray-400 text-sm">+880 1871-768725</div>
+                            <div class="text-slate-800 font-semibold">WhatsApp</div>
+                            <div class="text-slate-400 text-sm">+880 1871-768725</div>
                         </div>
                     </a>
                     <a href="tel:+8801871768725" class="glass glass-hover rounded-2xl p-6 flex items-center gap-4 block">
@@ -803,8 +823,8 @@
                             <i data-lucide="phone" class="w-6 h-6 text-brand-purple"></i>
                         </div>
                         <div>
-                            <div class="text-white font-semibold">Call Me</div>
-                            <div class="text-gray-400 text-sm">+880 1871-768725</div>
+                            <div class="text-slate-800 font-semibold">Call Me</div>
+                            <div class="text-slate-400 text-sm">+880 1871-768725</div>
                         </div>
                     </a>
                     <a href="mailto:nasirmahmud984@gmail.com" class="glass glass-hover rounded-2xl p-6 flex items-center gap-4 block">
@@ -812,8 +832,8 @@
                             <i data-lucide="mail" class="w-6 h-6 text-brand-blue"></i>
                         </div>
                         <div>
-                            <div class="text-white font-semibold">Email</div>
-                            <div class="text-gray-400 text-sm">nasirmahmud984@gmail.com</div>
+                            <div class="text-slate-800 font-semibold">Email</div>
+                            <div class="text-slate-400 text-sm">nasirmahmud984@gmail.com</div>
                         </div>
                     </a>
                     <a href="https://facebook.com/nasirsmartmarketing" target="_blank" class="glass glass-hover rounded-2xl p-6 flex items-center gap-4 block">
@@ -821,8 +841,8 @@
                             <i data-lucide="facebook" class="w-6 h-6 text-[#1877f2]"></i>
                         </div>
                         <div>
-                            <div class="text-white font-semibold">Facebook</div>
-                            <div class="text-gray-400 text-sm">Nasir Smart Marketing</div>
+                            <div class="text-slate-800 font-semibold">Facebook</div>
+                            <div class="text-slate-400 text-sm">Nasir Smart Marketing</div>
                         </div>
                     </a>
                     <div class="glass glass-hover rounded-2xl p-6 flex items-center gap-4">
@@ -830,52 +850,52 @@
                             <i data-lucide="map-pin" class="w-6 h-6 text-brand-indigo"></i>
                         </div>
                         <div>
-                            <div class="text-white font-semibold">Location</div>
-                            <div class="text-gray-400 text-sm">Rajbari, Bangladesh</div>
+                            <div class="text-slate-800 font-semibold">Location</div>
+                            <div class="text-slate-400 text-sm">Rajbari, Bangladesh</div>
                         </div>
                     </div>
                 </div>
                 <div class="lg:col-span-3" data-aos="fade-left">
-                    <form id="contactForm" class="glass rounded-3xl p-8 space-y-5">
+                    <form id="contactForm" class="glass-solid rounded-3xl p-8 space-y-5 shadow-lg shadow-brand-purple/5">
                         <div class="grid sm:grid-cols-2 gap-5">
                             <div>
-                                <label class="text-sm text-gray-400 mb-2 block">Full Name *</label>
-                                <input type="text" name="name" required placeholder="Your full name" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:border-brand-purple focus:outline-none transition-colors">
+                                <label class="text-sm text-slate-500 mb-2 block">Full Name *</label>
+                                <input type="text" name="name" required placeholder="Your full name" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple/10 transition-all">
                             </div>
                             <div>
-                                <label class="text-sm text-gray-400 mb-2 block">Email *</label>
-                                <input type="email" name="email" required placeholder="your@email.com" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:border-brand-purple focus:outline-none transition-colors">
+                                <label class="text-sm text-slate-500 mb-2 block">Email *</label>
+                                <input type="email" name="email" required placeholder="your@email.com" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple/10 transition-all">
                             </div>
                         </div>
                         <div class="grid sm:grid-cols-2 gap-5">
                             <div>
-                                <label class="text-sm text-gray-400 mb-2 block">Phone Number</label>
-                                <input type="tel" name="phone" placeholder="+880 1XXX-XXXXXX" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:border-brand-purple focus:outline-none transition-colors">
+                                <label class="text-sm text-slate-500 mb-2 block">Phone Number</label>
+                                <input type="tel" name="phone" placeholder="+880 1XXX-XXXXXX" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple/10 transition-all">
                             </div>
                             <div>
-                                <label class="text-sm text-gray-400 mb-2 block">Service Required *</label>
-                                <select name="service" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-brand-purple focus:outline-none transition-colors appearance-none">
-                                    <option value="" class="bg-gray-900">Select a service</option>
-                                    <option value="seo" class="bg-gray-900">SEO</option>
-                                    <option value="facebook-ads" class="bg-gray-900">Facebook Ads</option>
-                                    <option value="website-design" class="bg-gray-900">Website Design</option>
-                                    <option value="social-media" class="bg-gray-900">Social Media Marketing</option>
-                                    <option value="lead-generation" class="bg-gray-900">Lead Generation</option>
-                                    <option value="wordpress" class="bg-gray-900">WordPress Development</option>
-                                    <option value="ecommerce" class="bg-gray-900">E-Commerce Setup</option>
-                                    <option value="consultation" class="bg-gray-900">Digital Marketing Consultation</option>
-                                    <option value="other" class="bg-gray-900">Other</option>
+                                <label class="text-sm text-slate-500 mb-2 block">Service Required *</label>
+                                <select name="service" required class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:border-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple/10 transition-all appearance-none">
+                                    <option value="">Select a service</option>
+                                    <option value="seo">SEO</option>
+                                    <option value="facebook-ads">Facebook Ads</option>
+                                    <option value="website-design">Website Design</option>
+                                    <option value="social-media">Social Media Marketing</option>
+                                    <option value="lead-generation">Lead Generation</option>
+                                    <option value="wordpress">WordPress Development</option>
+                                    <option value="ecommerce">E-Commerce Setup</option>
+                                    <option value="consultation">Digital Marketing Consultation</option>
+                                    <option value="other">Other</option>
                                 </select>
                             </div>
                         </div>
                         <div>
-                            <label class="text-sm text-gray-400 mb-2 block">Message *</label>
-                            <textarea name="message" required rows="5" placeholder="Tell me about your project and goals..." class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:border-brand-purple focus:outline-none transition-colors resize-none"></textarea>
+                            <label class="text-sm text-slate-500 mb-2 block">Message *</label>
+                            <textarea name="message" required rows="5" placeholder="Tell me about your project and goals..." class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder-slate-400 focus:border-brand-purple focus:outline-none focus:ring-2 focus:ring-brand-purple/10 transition-all resize-none"></textarea>
                         </div>
-                        <button type="submit" class="btn-shine w-full py-4 rounded-xl bg-gradient-to-r from-brand-purple to-brand-blue text-white font-semibold text-lg hover:shadow-xl hover:shadow-brand-purple/30 transition-all flex items-center justify-center gap-2">
+                        <button type="submit" class="btn-shine w-full py-4 rounded-xl bg-gradient-to-r from-brand-purple to-brand-blue text-white font-semibold text-lg hover:shadow-xl hover:shadow-brand-purple/25 transition-all flex items-center justify-center gap-2">
                             <i data-lucide="send" class="w-5 h-5"></i> Send Message
                         </button>
-                        <p class="text-gray-600 text-xs text-center">Or reach me directly at <a href="mailto:nasirmahmud984@gmail.com" class="text-brand-purple hover:underline">nasirmahmud984@gmail.com</a> / <a href="tel:+8801871768725" class="text-brand-purple hover:underline">+880 1871-768725</a></p>
+                        <p class="text-slate-400 text-xs text-center">Or reach me directly at <a href="mailto:nasirmahmud984@gmail.com" class="text-brand-purple hover:underline">nasirmahmud984@gmail.com</a> / <a href="tel:+8801871768725" class="text-brand-purple hover:underline">+880 1871-768725</a></p>
                     </form>
                 </div>
             </div>
@@ -885,7 +905,7 @@
     <div class="section-divider"></div>
 
     <!-- ============ FOOTER ============ -->
-    <footer class="py-16 relative overflow-hidden">
+    <footer class="py-16 bg-slate-900 relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
                 <div class="lg:col-span-1">
@@ -893,18 +913,18 @@
                         <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-purple to-brand-blue flex items-center justify-center font-heading font-bold text-white text-lg">N</div>
                         <span class="font-heading font-bold text-lg text-white">Nasir Smart Marketing</span>
                     </div>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-6">Helping businesses grow with SEO, Website Design & High-Converting Facebook Ads.</p>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Helping businesses grow with SEO, Website Design & High-Converting Facebook Ads.</p>
                     <div class="flex gap-3">
-                        <a href="https://facebook.com/nasirsmartmarketing" target="_blank" class="w-10 h-10 rounded-xl glass flex items-center justify-center text-gray-400 hover:text-brand-purple hover:border-brand-purple/40 transition-all" aria-label="Facebook">
+                        <a href="https://facebook.com/nasirsmartmarketing" target="_blank" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-brand-purple hover:border-brand-purple/40 transition-all" aria-label="Facebook">
                             <i data-lucide="facebook" class="w-4 h-4"></i>
                         </a>
-                        <a href="https://wa.me/8801871768725" target="_blank" class="w-10 h-10 rounded-xl glass flex items-center justify-center text-gray-400 hover:text-[#25d366] hover:border-green-500/40 transition-all" aria-label="WhatsApp">
+                        <a href="https://wa.me/8801871768725" target="_blank" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-[#25d366] hover:border-green-500/40 transition-all" aria-label="WhatsApp">
                             <i data-lucide="message-circle" class="w-4 h-4"></i>
                         </a>
-                        <a href="mailto:nasirmahmud984@gmail.com" class="w-10 h-10 rounded-xl glass flex items-center justify-center text-gray-400 hover:text-brand-blue hover:border-brand-blue/40 transition-all" aria-label="Email">
+                        <a href="mailto:nasirmahmud984@gmail.com" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-brand-blue hover:border-brand-blue/40 transition-all" aria-label="Email">
                             <i data-lucide="mail" class="w-4 h-4"></i>
                         </a>
-                        <a href="tel:+8801871768725" class="w-10 h-10 rounded-xl glass flex items-center justify-center text-gray-400 hover:text-brand-purple hover:border-brand-purple/40 transition-all" aria-label="Phone">
+                        <a href="tel:+8801871768725" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-brand-purple hover:border-brand-purple/40 transition-all" aria-label="Phone">
                             <i data-lucide="phone" class="w-4 h-4"></i>
                         </a>
                     </div>
@@ -912,50 +932,48 @@
                 <div>
                     <h4 class="font-heading font-semibold text-white mb-4">Quick Links</h4>
                     <ul class="space-y-3">
-                        <li><a href="#hero" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Home</a></li>
-                        <li><a href="#about" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">About Me</a></li>
-                        <li><a href="#services" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Services</a></li>
-                        <li><a href="#portfolio" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Portfolio</a></li>
-                        <li><a href="#testimonials" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Testimonials</a></li>
-                        <li><a href="#contact" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Contact</a></li>
+                        <li><a href="#hero" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">About Me</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Services</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Portfolio</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Testimonials</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Contact</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="font-heading font-semibold text-white mb-4">Services</h4>
                     <ul class="space-y-3">
-                        <li><a href="#services" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Facebook Ads</a></li>
-                        <li><a href="#services" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">SEO Services</a></li>
-                        <li><a href="#services" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Website Design</a></li>
-                        <li><a href="#services" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Lead Generation</a></li>
-                        <li><a href="#services" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">Social Media Marketing</a></li>
-                        <li><a href="#services" class="text-gray-500 hover:text-brand-purple text-sm transition-colors">WordPress Development</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Facebook Ads</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">SEO Services</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Website Design</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Lead Generation</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">Social Media Marketing</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-brand-purple text-sm transition-colors">WordPress Development</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="font-heading font-semibold text-white mb-4">Contact Info</h4>
                     <ul class="space-y-3">
-                        <li class="flex items-center gap-2 text-gray-500 text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-brand-purple shrink-0"></i> Rajbari, Bangladesh</li>
-                        <li class="flex items-center gap-2 text-gray-500 text-sm"><i data-lucide="mail" class="w-4 h-4 text-brand-purple shrink-0"></i> <a href="mailto:nasirmahmud984@gmail.com" class="hover:text-brand-purple transition-colors">nasirmahmud984@gmail.com</a></li>
-                        <li class="flex items-center gap-2 text-gray-500 text-sm"><i data-lucide="phone" class="w-4 h-4 text-brand-purple shrink-0"></i> <a href="tel:+8801871768725" class="hover:text-brand-purple transition-colors">+880 1871-768725</a></li>
-                        <li class="flex items-center gap-2 text-gray-500 text-sm"><i data-lucide="message-circle" class="w-4 h-4 text-brand-purple shrink-0"></i> <a href="https://wa.me/8801871768725" target="_blank" class="hover:text-brand-purple transition-colors">WhatsApp Chat</a></li>
-                        <li class="flex items-center gap-2 text-gray-500 text-sm"><i data-lucide="clock" class="w-4 h-4 text-brand-purple shrink-0"></i> Sat-Thu: 10AM - 8PM</li>
+                        <li class="flex items-center gap-2 text-gray-400 text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-brand-purple shrink-0"></i> Rajbari, Bangladesh</li>
+                        <li class="flex items-center gap-2 text-gray-400 text-sm"><i data-lucide="mail" class="w-4 h-4 text-brand-purple shrink-0"></i> <a href="mailto:nasirmahmud984@gmail.com" class="hover:text-brand-purple transition-colors">nasirmahmud984@gmail.com</a></li>
+                        <li class="flex items-center gap-2 text-gray-400 text-sm"><i data-lucide="phone" class="w-4 h-4 text-brand-purple shrink-0"></i> <a href="tel:+8801871768725" class="hover:text-brand-purple transition-colors">+880 1871-768725</a></li>
+                        <li class="flex items-center gap-2 text-gray-400 text-sm"><i data-lucide="message-circle" class="w-4 h-4 text-brand-purple shrink-0"></i> <a href="https://wa.me/8801871768725" target="_blank" class="hover:text-brand-purple transition-colors">WhatsApp Chat</a></li>
+                        <li class="flex items-center gap-2 text-gray-400 text-sm"><i data-lucide="clock" class="w-4 h-4 text-brand-purple shrink-0"></i> Sat-Thu: 10AM - 8PM</li>
                     </ul>
                 </div>
             </div>
-            <div class="section-divider mb-8"></div>
+            <div class="h-px bg-white/10 mb-8"></div>
             <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
-                <p class="text-gray-600 text-sm">&copy; 2026 Nasir Smart Marketing. All Rights Reserved.</p>
-                <p class="text-gray-700 text-xs">Designed with ❤️ by Md. Nasir Fakir</p>
+                <p class="text-gray-500 text-sm">&copy; 2026 Nasir Smart Marketing. All Rights Reserved.</p>
+                <p class="text-gray-600 text-xs">Designed with ❤️ by Nasir Fakir</p>
             </div>
         </div>
     </footer>
 
-    <!-- WhatsApp Float Button -->
+    <!-- Floating Buttons -->
     <a href="https://wa.me/8801871768725" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
-
-    <!-- Call Float Button -->
     <a href="tel:+8801871768725" class="call-float" aria-label="Call now">
         <i data-lucide="phone" class="w-6 h-6 text-white"></i>
     </a>
@@ -968,7 +986,6 @@
         </div>
     </div>
 
-    <!-- AOS JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
@@ -992,7 +1009,6 @@
             initPortfolioFilter();
         });
 
-        // ==================== TYPING EFFECT ====================
         function initTypingEffect() {
             const texts = ['SEO Specialist', 'Website Designer', 'Facebook Ads Expert', 'Digital Marketing Expert'];
             let textIndex = 0, charIndex = 0, isDeleting = false;
@@ -1009,16 +1025,14 @@
             type();
         }
 
-        // ==================== NAVBAR ====================
         function initNavbar() {
             const navbar = document.getElementById('navbar');
             window.addEventListener('scroll', () => {
-                if (window.scrollY > 50) { navbar.classList.add('glass'); navbar.style.borderBottom = '1px solid rgba(255,255,255,0.05)'; }
-                else { navbar.classList.remove('glass'); navbar.style.borderBottom = 'none'; }
+                if (window.scrollY > 50) { navbar.classList.add('navbar-scrolled'); }
+                else { navbar.classList.remove('navbar-scrolled'); navbar.style.borderBottom = 'none'; }
             });
         }
 
-        // ==================== MOBILE MENU ====================
         function initMobileMenu() {
             const btn = document.getElementById('menuBtn');
             const close = document.getElementById('closeMenu');
@@ -1032,7 +1046,6 @@
             document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', closeMenu));
         }
 
-        // ==================== SERVICES ====================
         function renderServices() {
             const services = [
                 { icon: 'megaphone', name: 'Facebook Ads Management', desc: 'Strategic ad campaigns to maximize ROI and drive conversions.' },
@@ -1065,17 +1078,16 @@
             services.forEach((s, i) => {
                 grid.innerHTML += `
                     <div class="glass glass-hover rounded-2xl p-6 group" data-aos="fade-up" data-aos-delay="${(i % 8) * 50}">
-                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-purple/20 to-brand-blue/20 flex items-center justify-center mb-4 group-hover:from-brand-purple/40 group-hover:to-brand-blue/40 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-purple/10 to-brand-blue/10 flex items-center justify-center mb-4 group-hover:from-brand-purple/20 group-hover:to-brand-blue/20 transition-all">
                             <i data-lucide="${s.icon}" class="w-5 h-5 text-brand-purple"></i>
                         </div>
-                        <h3 class="font-heading font-semibold text-white mb-2 text-sm">${s.name}</h3>
-                        <p class="text-gray-500 text-xs leading-relaxed">${s.desc}</p>
+                        <h3 class="font-heading font-semibold text-slate-800 mb-2 text-sm">${s.name}</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">${s.desc}</p>
                     </div>`;
             });
             lucide.createIcons();
         }
 
-        // ==================== EXPERIENCE ====================
         function renderExperience() {
             const experiences = [
                 { title: 'Digital Marketing Specialist', period: '2020 - Present', desc: 'Leading comprehensive digital marketing strategies for businesses across multiple industries.' },
@@ -1092,26 +1104,25 @@
                 timeline.innerHTML += `
                     <div class="relative" data-aos="fade-right" data-aos-delay="${i * 100}">
                         <div class="timeline-dot" style="top:6px;"></div>
-                        <div class="glass rounded-xl p-5">
+                        <div class="glass-solid rounded-xl p-5">
                             <div class="text-brand-purple text-xs font-semibold mb-1">${exp.period}</div>
-                            <h4 class="font-heading font-semibold text-white text-sm">${exp.title}</h4>
-                            <p class="text-gray-500 text-xs mt-1">${exp.desc}</p>
+                            <h4 class="font-heading font-semibold text-slate-800 text-sm">${exp.title}</h4>
+                            <p class="text-slate-400 text-xs mt-1">${exp.desc}</p>
                         </div>
                     </div>`;
                 cards.innerHTML += `
                     <div class="glass glass-hover rounded-xl p-5 flex items-center gap-4" data-aos="fade-left" data-aos-delay="${i * 100}">
-                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-purple/20 to-brand-blue/20 flex items-center justify-center shrink-0">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-purple/10 to-brand-blue/10 flex items-center justify-center shrink-0">
                             <span class="text-brand-purple font-bold text-sm">${String(i + 1).padStart(2, '0')}</span>
                         </div>
                         <div>
-                            <h4 class="font-heading font-semibold text-white text-sm">${exp.title}</h4>
-                            <p class="text-gray-500 text-xs">${exp.period}</p>
+                            <h4 class="font-heading font-semibold text-slate-800 text-sm">${exp.title}</h4>
+                            <p class="text-slate-400 text-xs">${exp.period}</p>
                         </div>
                     </div>`;
             });
         }
 
-        // ==================== SKILLS ====================
         function renderSkills() {
             const skills = [
                 { name: 'Facebook Ads', percent: 95 },
@@ -1127,9 +1138,9 @@
             const circlesContainer = document.getElementById('skillCircles');
             skills.forEach((skill, i) => {
                 barsContainer.innerHTML += `
-                    <div class="glass rounded-xl p-5" data-aos="fade-right" data-aos-delay="${i * 80}">
+                    <div class="glass-solid rounded-xl p-5" data-aos="fade-right" data-aos-delay="${i * 80}">
                         <div class="flex justify-between mb-2">
-                            <span class="text-white font-medium text-sm">${skill.name}</span>
+                            <span class="text-slate-700 font-medium text-sm">${skill.name}</span>
                             <span class="text-brand-purple font-semibold text-sm">${skill.percent}%</span>
                         </div>
                         <div class="skill-bar-bg h-2">
@@ -1144,33 +1155,29 @@
                     <div class="flex flex-col items-center gap-3" data-aos="zoom-in" data-aos-delay="${i * 100}">
                         <div class="relative w-24 h-24">
                             <svg class="w-24 h-24 -rotate-90" viewBox="0 0 100 100">
-                                <circle cx="50" cy="50" r="45" stroke="rgba(255,255,255,0.06)" stroke-width="6" fill="none"/>
+                                <circle cx="50" cy="50" r="45" stroke="rgba(124,58,237,0.08)" stroke-width="6" fill="none"/>
                                 <circle cx="50" cy="50" r="45" stroke="url(#skillGrad)" stroke-width="6" fill="none"
                                     stroke-dasharray="${circumference}" stroke-dashoffset="${offset}" stroke-linecap="round"/>
                             </svg>
                             <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-white font-bold text-sm">${skill.percent}%</span>
+                                <span class="text-slate-800 font-bold text-sm">${skill.percent}%</span>
                             </div>
                         </div>
-                        <span class="text-gray-400 text-xs text-center">${skill.name}</span>
+                        <span class="text-slate-500 text-xs text-center">${skill.name}</span>
                     </div>`;
             });
             circlesContainer.innerHTML = `
                 <svg width="0" height="0"><defs><linearGradient id="skillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" style="stop-color:#7c3aed"/><stop offset="100%" style="stop-color:#3b82f6"/>
                 </linearGradient></defs></svg>` + circlesContainer.innerHTML;
-
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.querySelectorAll('.skill-bar-fill').forEach(bar => { bar.style.width = bar.dataset.width + '%'; });
-                    }
+                    if (entry.isIntersecting) { entry.target.querySelectorAll('.skill-bar-fill').forEach(bar => { bar.style.width = bar.dataset.width + '%'; }); }
                 });
             }, { threshold: 0.3 });
             observer.observe(barsContainer);
         }
 
-        // ==================== CERTIFICATIONS ====================
         function renderCertifications() {
             const certs = [
                 { title: 'Digital Marketing Certification', org: 'Google', date: '2023', img: 'https://picsum.photos/seed/cert-dm/600/400.jpg' },
@@ -1186,14 +1193,14 @@
                     <div class="glass glass-hover rounded-2xl overflow-hidden group" data-aos="fade-up" data-aos-delay="${i * 100}">
                         <div class="relative overflow-hidden">
                             <img src="${c.img}" alt="${c.title}" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
-                            <button onclick="openLightbox('${c.img}')" class="absolute top-3 right-3 w-8 h-8 rounded-lg glass flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity" aria-label="Preview certificate">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                            <button onclick="openLightbox('${c.img}')" class="absolute top-3 right-3 w-8 h-8 rounded-lg bg-white/80 backdrop-blur flex items-center justify-center text-slate-700 opacity-0 group-hover:opacity-100 transition-opacity" aria-label="Preview certificate">
                                 <i data-lucide="maximize-2" class="w-4 h-4"></i>
                             </button>
                         </div>
                         <div class="p-5">
-                            <h3 class="font-heading font-semibold text-white text-sm mb-1">${c.title}</h3>
-                            <p class="text-gray-500 text-xs mb-3">Issued by ${c.org} • ${c.date}</p>
+                            <h3 class="font-heading font-semibold text-slate-800 text-sm mb-1">${c.title}</h3>
+                            <p class="text-slate-400 text-xs mb-3">Issued by ${c.org} • ${c.date}</p>
                             <button class="text-brand-purple text-xs font-semibold flex items-center gap-1 hover:gap-2 transition-all">
                                 Verify <i data-lucide="external-link" class="w-3 h-3"></i>
                             </button>
@@ -1203,20 +1210,10 @@
             lucide.createIcons();
         }
 
-        function openLightbox(src) {
-            document.getElementById('lightboxImg').src = src;
-            document.getElementById('lightbox').classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-        function closeLightbox() {
-            document.getElementById('lightbox').classList.remove('active');
-            document.body.style.overflow = '';
-        }
-        document.getElementById('lightbox').addEventListener('click', (e) => {
-            if (e.target === document.getElementById('lightbox')) closeLightbox();
-        });
+        function openLightbox(src) { document.getElementById('lightboxImg').src = src; document.getElementById('lightbox').classList.add('active'); document.body.style.overflow = 'hidden'; }
+        function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); document.body.style.overflow = ''; }
+        document.getElementById('lightbox').addEventListener('click', (e) => { if (e.target === document.getElementById('lightbox')) closeLightbox(); });
 
-        // ==================== PORTFOLIO ====================
         function renderPortfolio() {
             const projects = [
                 { title: 'E-Commerce SEO Overhaul', category: 'seo', industry: 'E-Commerce', result: '250% organic traffic increase', img: 'https://picsum.photos/seed/port-seo1/600/400.jpg' },
@@ -1235,14 +1232,14 @@
                     <div class="portfolio-item glass glass-hover rounded-2xl overflow-hidden group" data-category="${p.category}" data-aos="fade-up" data-aos-delay="${(i % 3) * 100}">
                         <div class="relative overflow-hidden">
                             <img src="${p.img}" alt="${p.title}" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
                                 <a href="https://wa.me/8801871768725?text=${encodeURIComponent('Hi Nasir! I am interested in your portfolio project: ' + p.title)}" target="_blank" class="btn-shine px-5 py-2 rounded-full bg-gradient-to-r from-brand-purple to-brand-blue text-white text-xs font-semibold">View Case Study</a>
                             </div>
                         </div>
                         <div class="p-5">
                             <div class="inline-block px-3 py-1 rounded-full bg-brand-purple/10 text-brand-purple text-xs font-medium mb-2">${p.industry}</div>
-                            <h3 class="font-heading font-semibold text-white text-sm mb-1">${p.title}</h3>
-                            <p class="text-green-400 text-xs font-medium flex items-center gap-1"><i data-lucide="trending-up" class="w-3 h-3"></i> ${p.result}</p>
+                            <h3 class="font-heading font-semibold text-slate-800 text-sm mb-1">${p.title}</h3>
+                            <p class="text-emerald-600 text-xs font-medium flex items-center gap-1"><i data-lucide="trending-up" class="w-3 h-3"></i> ${p.result}</p>
                         </div>
                     </div>`;
             });
@@ -1267,7 +1264,6 @@
             });
         }
 
-        // ==================== ACHIEVEMENTS ====================
         function renderAchievements() {
             const achievements = [
                 { icon: 'briefcase', number: 150, label: 'Projects Completed' },
@@ -1280,18 +1276,17 @@
             const grid = document.getElementById('achievementsGrid');
             achievements.forEach((a, i) => {
                 grid.innerHTML += `
-                    <div class="glass glass-hover rounded-2xl p-8 text-center" data-aos="zoom-in" data-aos-delay="${(i % 6) * 100}">
-                        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-purple/20 to-brand-blue/20 flex items-center justify-center mx-auto mb-4">
+                    <div class="glass-solid glass-hover rounded-2xl p-8 text-center" data-aos="zoom-in" data-aos-delay="${(i % 6) * 100}">
+                        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-purple/10 to-brand-blue/10 flex items-center justify-center mx-auto mb-4">
                             <i data-lucide="${a.icon}" class="w-6 h-6 text-brand-purple"></i>
                         </div>
                         <div class="text-3xl lg:text-4xl font-bold gradient-text counter-number" data-target="${a.number}">0</div>
-                        <div class="text-gray-400 text-sm mt-2">${a.label}</div>
+                        <div class="text-slate-500 text-sm mt-2">${a.label}</div>
                     </div>`;
             });
             lucide.createIcons();
         }
 
-        // ==================== COUNTERS ====================
         function initCounters() {
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
@@ -1317,7 +1312,6 @@
             document.querySelectorAll('#achievementsGrid, #hero').forEach(el => observer.observe(el));
         }
 
-        // ==================== WHY CHOOSE ME ====================
         function renderWhyChoose() {
             const reasons = [
                 { icon: 'shield-check', title: 'Professional Service', desc: 'Delivering top-quality work with professionalism and dedication.' },
@@ -1333,17 +1327,16 @@
             reasons.forEach((r, i) => {
                 grid.innerHTML += `
                     <div class="glass glass-hover rounded-2xl p-6 text-center group" data-aos="fade-up" data-aos-delay="${(i % 4) * 100}">
-                        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-purple/20 to-brand-blue/20 flex items-center justify-center mx-auto mb-4 group-hover:from-brand-purple/40 group-hover:to-brand-blue/40 transition-all">
+                        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-purple/10 to-brand-blue/10 flex items-center justify-center mx-auto mb-4 group-hover:from-brand-purple/20 group-hover:to-brand-blue/20 transition-all">
                             <i data-lucide="${r.icon}" class="w-6 h-6 text-brand-purple"></i>
                         </div>
-                        <h3 class="font-heading font-semibold text-white text-sm mb-2">${r.title}</h3>
-                        <p class="text-gray-500 text-xs leading-relaxed">${r.desc}</p>
+                        <h3 class="font-heading font-semibold text-slate-800 text-sm mb-2">${r.title}</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">${r.desc}</p>
                     </div>`;
             });
             lucide.createIcons();
         }
 
-        // ==================== TESTIMONIALS ====================
         function renderTestimonials() {
             const testimonials = [
                 { name: 'Ahmed Rahman', country: 'Bangladesh', text: 'Nasir transformed our online presence completely. Our organic traffic increased by 300% within 6 months. His SEO expertise is outstanding!', rating: 5, img: 'https://picsum.photos/seed/client1/100/100.jpg' },
@@ -1358,14 +1351,14 @@
                 const stars = Array(t.rating).fill('<i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>').join('');
                 track.innerHTML += `
                     <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-3">
-                        <div class="glass rounded-2xl p-6 h-full flex flex-col">
+                        <div class="glass-solid rounded-2xl p-6 h-full flex flex-col shadow-sm">
                             <div class="flex gap-1 mb-4">${stars}</div>
-                            <p class="text-gray-300 text-sm leading-relaxed flex-grow mb-6">"${t.text}"</p>
-                            <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                            <p class="text-slate-600 text-sm leading-relaxed flex-grow mb-6">"${t.text}"</p>
+                            <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
                                 <img src="${t.img}" alt="${t.name}" class="w-10 h-10 rounded-full object-cover" loading="lazy">
                                 <div>
-                                    <div class="text-white font-semibold text-sm">${t.name}</div>
-                                    <div class="text-gray-500 text-xs flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3"></i> ${t.country}</div>
+                                    <div class="text-slate-800 font-semibold text-sm">${t.name}</div>
+                                    <div class="text-slate-400 text-xs flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3"></i> ${t.country}</div>
                                 </div>
                             </div>
                         </div>
@@ -1387,7 +1380,6 @@
             track.style.transform = `translateX(-${testimonialIndex * slideWidth}%)`;
         }
 
-        // ==================== FAQ ====================
         function renderFAQ() {
             const faqs = [
                 { q: 'What services do you provide?', a: 'I provide comprehensive digital marketing services including SEO, Facebook Ads Management, Website Design, WordPress Development, Lead Generation, Social Media Marketing, Content Marketing, Email Marketing, YouTube Marketing, and Digital Marketing Consultation. Each service is tailored to meet your specific business goals.' },
@@ -1400,13 +1392,13 @@
             const container = document.getElementById('faqContainer');
             faqs.forEach((faq, i) => {
                 container.innerHTML += `
-                    <div class="glass rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="${i * 80}">
+                    <div class="glass-solid rounded-2xl overflow-hidden" data-aos="fade-up" data-aos-delay="${i * 80}">
                         <button class="faq-btn w-full flex items-center justify-between p-6 text-left" onclick="toggleFAQ(this)">
-                            <span class="text-white font-semibold text-sm pr-4">${faq.q}</span>
+                            <span class="text-slate-800 font-semibold text-sm pr-4">${faq.q}</span>
                             <i data-lucide="chevron-down" class="w-5 h-5 text-brand-purple shrink-0 faq-icon transition-transform duration-300"></i>
                         </button>
                         <div class="faq-answer px-6 pb-0">
-                            <p class="text-gray-400 text-sm leading-relaxed pb-6">${faq.a}</p>
+                            <p class="text-slate-500 text-sm leading-relaxed pb-6">${faq.a}</p>
                         </div>
                     </div>`;
             });
@@ -1422,7 +1414,6 @@
             if (!isOpen) { answer.classList.add('open'); icon.style.transform = 'rotate(180deg)'; }
         }
 
-        // ==================== CONTACT FORM ====================
         function initContactForm() {
             document.getElementById('contactForm').addEventListener('submit', (e) => {
                 e.preventDefault();
@@ -1432,9 +1423,7 @@
                 const phone = formData.get('phone') || 'N/A';
                 const service = formData.get('service');
                 const message = formData.get('message');
-                const waMessage = encodeURIComponent(
-                    `Hello Nasir! I'm ${name}.\n\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\n\nMessage: ${message}`
-                );
+                const waMessage = encodeURIComponent(`Hello Nasir! I'm ${name}.\n\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\n\nMessage: ${message}`);
                 window.open(`https://wa.me/8801871768725?text=${waMessage}`, '_blank');
                 showToast('Message prepared! Redirecting to WhatsApp...');
                 e.target.reset();
@@ -1448,7 +1437,6 @@
             setTimeout(() => toast.classList.remove('show'), 4000);
         }
 
-        // ==================== SMOOTH SCROLL ====================
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function(e) {
                 e.preventDefault();
@@ -1457,7 +1445,6 @@
             });
         });
 
-        // ==================== KEYBOARD ====================
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 closeLightbox();
